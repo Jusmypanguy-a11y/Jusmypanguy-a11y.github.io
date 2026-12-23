@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.jusmypanguy_a11y.twa",
+      "sha256_cert_fingerprints": ["85:8D:41:1B:C8:76:02:8B:C2:92:BE:12:0A:44:93:28:30:20:26:F8:1B:2A:14:62:09:59:61:B2:F8:F9:71:50"]
+    }
+  }
+]
